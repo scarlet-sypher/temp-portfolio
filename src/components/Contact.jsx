@@ -47,14 +47,7 @@ export default function Contact() {
                 label: 'Email',
                 value: 'ayushjha002@gmail.com',
                 href: 'mailto:ayushjha002@gmail.com',
-              },
-              {
-                key: 'phone',
-                icon: Phone,
-                label: 'Phone',
-                value: '+91-9862820693',
-                href: 'tel:+919862820693',
-              },
+              }
             ].map(item => {
               const Icon = item.icon
               return (
